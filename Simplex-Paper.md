@@ -1,0 +1,1 @@
+A paper that describes a way to solve R-combinatorial problems in O(n^2) time rather than O(2^n) time by trading time for storage space. The theory behind this technique involves Pascal's Triangle and higher-dimensional analogues to triangular numbers, and has strong applications in the fields of data structures and software development.
